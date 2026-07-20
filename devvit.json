@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "con-ruky",
+  "name": "hivemindsgsme",
   "permissions": {
     "redis": true,
     "reddit": true
@@ -25,7 +25,7 @@
     "items": [
       {
         "label": "Create a new post",
-        "description": "con-ruky",
+        "description": "hivemind",
         "location": "subreddit",
         "forUserType": "moderator",
         "endpoint": "/internal/menu/post-create"
@@ -44,6 +44,14 @@
   },
   "triggers": {
     "onAppInstall": "/internal/triggers/on-app-install"
+  },
+  "scheduler": {
+    "tasks": {
+      "lock-yesterday": {
+        "endpoint": "/internal/scheduler/lock-yesterday",
+        "cron": "5 0 * * *"
+      }
+    }
   },
   "scripts": {
     "build": "vite build",
