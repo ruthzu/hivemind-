@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HiveMind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="splash.css">
+</head>
+
+<body>
+
+  <!-- sparse ambient stars, positioned by hand for a natural scatter -->
+  <div class="star" style="top: 12%; left: 18%; animation-delay: 0s;"></div>
+  <div class="star" style="top: 22%; left: 78%; animation-delay: 1.2s;"></div>
+  <div class="star" style="top: 65%; left: 10%; animation-delay: 2.1s;"></div>
+  <div class="star" style="top: 78%; left: 85%; animation-delay: 0.6s;"></div>
+  <div class="star" style="top: 8%; left: 55%; animation-delay: 1.8s;"></div>
+  <div class="star" style="top: 88%; left: 40%; animation-delay: 2.6s;"></div>
+
+  <div id="welcome-screen">
+    <div class="hive-mark"></div>
+    <h1 id="title">Hey there 👋</h1>
+    <p class="welcome-tagline">Welcome to HiveMind</p>
+
+    <div class="welcome-explainer">
+      <p>Every day, everyone tries to guess the same thing: what will the <strong>crowd</strong> end up guessing?</p>
+      <p>Drag a slider, rate how sure you are, and watch how you stack up against everyone else — live.</p>
+      <p>Every day's result becomes a permanent star in the <strong>Observatory</strong> — a shared history the whole
+        community builds together.</p>
+    </div>
+
+    <button id="start-button">Start Guessing</button>
+  </div>
+
+  <script type="module" src="splash.js"></script>
+
+</body>
+
+</html>
