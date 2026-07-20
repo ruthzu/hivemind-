@@ -4,3 +4,5 @@ dist
 .env
 AI_CONTEXT.md
 AGENTS.md
+.vscode
+.orcode
