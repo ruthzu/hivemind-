@@ -2,3 +2,5 @@ node_modules
 .DS_Store
 dist
 .env
+AI_CONTEXT.md
+AGENTS.md
