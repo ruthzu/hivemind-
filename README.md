@@ -49,7 +49,7 @@ Depending on how close (or how confidently wrong) your guess was, you earn **fla
 npm install -g devvit
 devvit login
 
-git clone <this-repo-url>
+git clone https://github.com/ruthzu/hivemind-.git
 cd hivemind
 npm install
 
